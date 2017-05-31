@@ -1,4 +1,6 @@
 Welcome to the MentalHealth wiki!
+
+
 ##05/31/2017
 Today I finished 200 lines in DSM_symptom file. There are a few problems we solved. For example, Diagnosis with same symptom but different severity(also same code) are separated into different codes. However, this only happend when number of symptoms required for different severity levels are different. 
 We also determined to change the code of certain diagnosis that have same code but different symptoms. The one I changed is the code for Phencyclidine Intoxication and Other Hallucinogen Intoxication. I added word description after their codes. 
