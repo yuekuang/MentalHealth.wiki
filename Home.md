@@ -1,9 +1,13 @@
 Welcome to the MentalHealth wiki!
 
 ## 06/01/2017
-I have completed most of the rows today and also added so many roles. Tomorrow Lucy(Thanks Lucy for helping me) and I will work on "Major and Mild Neurocognitive Disorders" in chapter 17. Rather than adding rows at the end of the document, we are going to create a new table first and add to the original one after we have finished it in the new one. After that, all of us will begin to check each others' work. 
-Fun thing today: we went to the design thinking initiative today and got the chance to see so many cool things. 
+I have completed most of the rows today and also added so many roles. Tomorrow Lucy(Thanks Lucy for helping me) and I will work on "Major and Mild Neurocognitive Disorders" in chapter 17. Rather than adding rows at the end of the document, we are going to create a new table first and add to the original one after we have finished it in the new one. 
+> RJC: This is a very good idea, it will help minimize the possibility that we accidentally overwrite someone else's work! +1
 
+After that, all of us will begin to check each others' work. 
+
+Fun thing today: we went to the design thinking initiative today and got the chance to see so many cool things. 
+> RJC: I'm glad you enjoyed it! We are working on scheduling a workshop in the next few weeks where those of you that are interested can go get trained on the equipment and then build something
 ## 05/31/2017
 Today I finished 200 lines in DSM_symptom file. There are a few problems we solved. For example, Diagnosis with same symptom but different severity(also same code) are separated into different codes. However, this only happend when number of symptoms required for different severity levels are different. 
 We also determined to change the code of certain diagnosis that have same code but different symptoms. The one I changed is the code for Phencyclidine Intoxication and Other Hallucinogen Intoxication. I added word description after their codes. 
