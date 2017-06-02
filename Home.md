@@ -1,5 +1,14 @@
 Welcome to the MentalHealth wiki!
 
+## 06/02/2017
+The Neurocognitive Disorder is more complicated than I thought. Lucy and I spent most of the time working on different kinds of major/mild neurocognitive disorder. I also was able to help Kelly to finish specifiers for major depressive orders. 
+There are a few important thing we have decided:
+1. We decide to ignore the code that is leading to possible rather than probable diagnosis.
+2. For all the mild neurocognitive disorders, we are only using the code G31.84 as instructed on book. To differentiate them, we added words after each of the code(such as "G31.84_Hungtington's disease").
+3. we marked all the lines that we are going to delete as gray and notes as red (we don't know whether we should get rid of notes since they are neither symptom or evidence).
+Anyway, weekend is coming!!!!!!
+
+
 ## 06/01/2017
 I have completed most of the rows today and also added so many roles. Tomorrow Lucy(Thanks Lucy for helping me) and I will work on "Major and Mild Neurocognitive Disorders" in chapter 17. Rather than adding rows at the end of the document, we are going to create a new table first and add to the original one after we have finished it in the new one. 
 > RJC: This is a very good idea, it will help minimize the possibility that we accidentally overwrite someone else's work! +1
