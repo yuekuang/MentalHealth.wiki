@@ -5,7 +5,9 @@ The Neurocognitive Disorder is more complicated than I thought. Lucy and I spent
 There are a few important thing we have decided:
 1. We decide to ignore the code that is leading to possible rather than probable diagnosis.
 2. For all the mild neurocognitive disorders, we are only using the code G31.84 as instructed on book. To differentiate them, we added words after each of the code(such as "G31.84_Hungtington's disease").
+> +1
 3. we marked all the lines that we are going to delete as gray and notes as red (we don't know whether we should get rid of notes since they are neither symptom or evidence).
+> Let's mark notes for removal. Provided we committing to data to github regularly, we can always roll back if we need to. However, for now I think it makes the most sense to eliminate them.
 Anyway, weekend is coming!!!!!!
 
 
