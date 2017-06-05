@@ -1,5 +1,16 @@
 Welcome to the MentalHealth wiki!
 
+## 06/05/2017
+Monday!!!
+In the morning, we fixed all the empty lines in the file we were working on last week(BRAVO!!). Now we are creating a new file. Rather than having a long and wide file, we are going to have a skinny version of it. 
+It is similar to what I have learned in data structures. Every piece of information will become a node, and they are connected with each other through edges we wrote in a file storing all kinds of relationships. By using "From" and "To", we are creating a directed graph, and thus its also easier for us to demonstrate the hierarchy of information. For now, we ignored the specifier and only created the file based on basic information( including evidence, symptom, duration, number of evidence required, ageOfOnset, chapter, category....). The benefit of doing so is we can now have a simpler data file. For instance, we can have one single type of duration referring to different symptoms who have same duration.
+Rather than working on sections we were working on last week, we decided to have people working on different portion of the data, so they can do somewhat of proofreading while creating the new file.
+Goal of the week:
+1. complete the new data file (my part is from 1st to 800th row)
+P.S: We are running out of snacks again :(
+
+
+
 ## 06/02/2017
 The Neurocognitive Disorder is more complicated than I thought. Lucy and I spent most of the time working on different kinds of major/mild neurocognitive disorder. I also was able to help Kelly to finish specifiers for major depressive orders. 
 There are a few important thing we have decided:
