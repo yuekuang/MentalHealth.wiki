@@ -1,5 +1,9 @@
 Welcome to the MentalHealth wiki!
 
+## 06/06/2017
+I complete 230 rows today. What an achievement..
+There are plenty of rows. Our big problem right now is that many symptoms are repeated in different diagnosis and chapters. Since we are working on different sections, we should always check whether the symptom has already been indexed by other people in the file.
+
 ## 06/05/2017
 Monday!!!
 In the morning, we fixed all the empty lines in the file we were working on last week(BRAVO!!). Now we are creating a new file. Rather than having a long and wide file, we are going to have a skinny version of it. 
