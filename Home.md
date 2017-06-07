@@ -1,5 +1,9 @@
 Welcome to the MentalHealth wiki!
 
+## 06/07/2017
+Finished another 200 rows again!!
+Jordan's friend Georges came to see us today. We are very impressed by his suggestions given to our projects. I wish I can take his class in UMASS, but his class only open for graduates students.
+
 ## 06/06/2017
 I complete 230 rows today. What an achievement..
 There are plenty of rows. Our big problem right now is that many symptoms are repeated in different diagnosis and chapters. Since we are working on different sections, we should always check whether the symptom has already been indexed by other people in the file.
