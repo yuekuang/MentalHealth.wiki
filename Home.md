@@ -1,4 +1,7 @@
 Welcome to the MentalHealth wiki!
+## 06/08/2017
+Yeah! I completed my 800 rows! (Lucy helped me with 60 rows also) 
+I also have done something for the survival center project and updated my wiki for that project.
 
 ## 06/07/2017
 Finished another 200 rows again!!
