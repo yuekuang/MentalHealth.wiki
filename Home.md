@@ -1,4 +1,8 @@
 Welcome to the MentalHealth wiki!
+##06/12/2017 
+Since we are done with data wrangling, now we are working on writing the program to first combine the two datafile (relationship +dataset) and then convert it into json. The last time I worked with python was 1 and half year ago, so I went on a small tutorial for python last Friday and recovered my python skills(maybe). 
+Jiyoung and I worked on writing a program to combine the two datafile. We used sections of our data to test the program and it worked pretty well. However, its got some problems when we tried it on our whole datafile. 
+
 ## 06/08/2017
 Yeah! I completed my 800 rows! (Lucy helped me with 60 rows also) 
 I also have done something for the survival center project and updated my wiki for that project.
