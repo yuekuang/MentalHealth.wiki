@@ -1,4 +1,8 @@
 Welcome to the MentalHealth wiki!
+##06/13/2017
+After talking to Jordan, we decided not to first consider about how to change index in the relationship file into specific information. We will have MySQL to store data, HTML as the front-end(browser), and python+flask as the connector. The Webpage will record the userInput/Action, and send the signal to the python program. The python program will translate user's input into command to request corresponding information in the MySQL database. 
+We spent much time separating relationship file into multiple files according to the relation types. After creating a local connection in MySQL, we managed to connect it with python.
+
 ## 06/12/2017 
 Since we are done with data wrangling, now we are working on writing the program to first combine the two datafile (relationship +dataset) and then convert it into json. The last time I worked with python was 1 and half year ago, so I went on a small tutorial for python last Friday and recovered my python skills(maybe). 
 Jiyoung and I worked on writing a program to combine the two datafile. We used sections of our data to test the program and it worked pretty well. However, its got some problems when we tried it on our whole datafile. 
