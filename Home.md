@@ -1,5 +1,12 @@
 Welcome to the MentalHealth wiki!
-##06/13/2017
+## 07/12/2017
+We figured out how to change the color of the photo that we wanted to use as our background for the title. Since I don't know anything about the CSS and only knows a little about html, I spent most of the day learning online courses about CSS.
+We also decided what fonts and color themes we should use for our website. 
+
+## 07/11/2017
+After discussing with Jordan, we had a clearer view of how should we design the interface. We will have clinician first click on domain and choose one category. Then the computer will ask clinician questions based on the category. After getting enough information about that specific category, the computer will narrow down possible diagnosis. It will show 1-3 most likely diagnosis, multiple possible diagnosis, and diagnosis that are not possible based on the information the clinician has given. 
+
+## 06/13/2017
 After talking to Jordan, we decided not to first consider about how to change index in the relationship file into specific information. We will have MySQL to store data, HTML as the front-end(browser), and python+flask as the connector. The Webpage will record the userInput/Action, and send the signal to the python program. The python program will translate user's input into command to request corresponding information in the MySQL database. 
 We spent much time separating relationship file into multiple files according to the relation types. After creating a local connection in MySQL, we managed to connect it with python.
 
