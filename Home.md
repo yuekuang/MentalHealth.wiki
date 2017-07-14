@@ -1,4 +1,7 @@
 Welcome to the MentalHealth wiki!
+## 07/13/2017
+Finding themes in each category (probably will finish this on Monday.
+
 ## 07/12/2017
 We figured out how to change the color of the photo that we wanted to use as our background for the title. Since I don't know anything about the CSS and only knows a little about html, I spent most of the day learning online courses about CSS.
 We also decided what fonts and color themes we should use for our website. 
