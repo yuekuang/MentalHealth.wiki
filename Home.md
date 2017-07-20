@@ -1,4 +1,19 @@
 Welcome to the MentalHealth wiki!
+## 07/20/2017
+In the past 4 days, Jiyoung and I were working on assigning subcategories to symptoms and evidence in different categories. We also wrote the questions that we are going to ask clinicians in the interface based on the subcategories we created. 
+I have been thinking about how the interface should work this afternoon. Here is what I have think of: 
+1. The clinician will first click on a domain
+2. and then he/she/they will click on a category
+3. there will be questions listed for that category, and the clinicians need to answer at least one of them in order to return any diagnosis...
+4. for each question, there are three options : yes, no, skip
+5. if the clinician click on "yes", the symptoms and evidence that meet the subcategory will be returned. And the possibility of all the diagnosis involving those symptoms and evidence need to be recalculated. 
+ (Calculation: for example, if diagnosis F40 has 5 symptoms, each symptoms will represent 20%. The total will be 100% and all diagnosis begin from 0 %. When clinician click yes to any of the symptom, there will be 20 percent added to the possibility of that diagnosis. If the clinician click no, there will be a 20 percent decrease to the possibility of that diagnosis. It is possible that the possibility indicator is negative. All the diagnosis with indicator below zero will be categorized as least possible).
+6. if the clinician click on "skip", no calculation will be processed.
+* there should be a button for clinician to clear all the information that has been entered. 
+*whenever a choice has been made, the computer should recalculate the possibility of each diagnosis. 
+
+
+
 ## 07/14/2017
 Finding themes in each category (probably will finish this on Monday.
 
